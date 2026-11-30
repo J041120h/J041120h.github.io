@@ -70,11 +70,6 @@ document.documentElement.setAttribute('data-theme',t);})();
     <p>Three applications, each started from a plain-language request, show the range of analyses it supports:</p>
     <ul class="points"><li><strong>Hi-Plex CUT&amp;Tag</strong> (human K562 cells): from raw reads to joint clustering and annotation of factor-pair profiles, identifying combinatorial chromatin states with curated tools alone.</li><li><strong>ChIP-DIP</strong> (mouse dendritic cells, a type of immune cell, after stimulation with the bacterial molecule LPS): peaks, pathway enrichment and two custom plots, which showed increased acetylation at the chemokine locus after stimulation.</li><li><strong>ENCODE ChIP-seq</strong>: ten histone marks compared jointly between two cell lines with differential principal component analysis, reusing the same downstream tools on conventional data.</li></ul>
   </section>
-  <section>
-    <h2>Expert tools make specialized analyses reproducible but still require review</h2>
-    <p>For specialized assays, a script that runs is not evidence of a correct analysis. ChromaPilot shows a practical alternative: encode validated expert steps as tools, record how they connect, and let the LLM orchestrate rather than improvise. In the benchmark this gave results that matched expert analyses (Fig. 5E), and every run leaves a script that reproduces it (Fig. 1D). New assays could be shared the same way, with their tools and graph, while existing downstream modules are reused and Autocode covers one-off requests.</p>
-    <p>The evidence has limits. The benchmark covers a defined task suite built around two multiplexed assays and a small set of datasets and models; agreement with a reference measures faithful execution, not whether every analysis choice is biologically right; and adding an assay still requires expert implementation and testing. Generated reports also need expert review.</p>
-  </section>
 
 </main>
 
